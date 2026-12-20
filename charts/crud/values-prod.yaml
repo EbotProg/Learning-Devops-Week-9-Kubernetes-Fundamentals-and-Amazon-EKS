@@ -22,7 +22,7 @@ autoscaling:
 ingress:
   enabled: true
   host: w9.ebotprog.ink
-  certificateArn: "arn:aws:acm:eu-north-1:110566986807:certificate/8c1fc676-3a74-4267-8d4b-84d3d6c932a8"
+  certificateArn: "arn:aws:acm:eu-north-1:110566986807:certificate/0df8ac93-36fe-4c4d-837f-844b82a0ac89"
 
 externalSecret:
   enabled: true
